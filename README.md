@@ -78,7 +78,7 @@ entries and pictures, the share revision and the last error. Admins get a
 ## Assistant tools
 
 The hub's assistant (e.g. the voice app) can ask what's on through one read-only tool, offered
-in every mode (guest, dashboard and owner). The hub only offers it when `sunpeaks_events` is in
+to both roles (guest and admin). The hub only offers it when `sunpeaks_events` is in
 its `assistant_apps` setting (Settings > Location > Assistant).
 
 | Tool | Params (all optional) | Answers |
